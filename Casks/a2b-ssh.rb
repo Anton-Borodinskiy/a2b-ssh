@@ -1,6 +1,6 @@
 cask "a2b-ssh" do
-  version "1.2.0"
-  sha256 "870e7c4e1998b45a46c8a2d32d9e2ae1a89db65404002e1b62481c334408fb35"
+  version "1.2.1"
+  sha256 "51d46bbab74e4181dbcca03e0135d1e1ac00a254ef3c836f658406b56bfcb14b"
 
   url "https://github.com/Anton-Borodinskiy/a2b-ssh/releases/download/v#{version}/A2B-SSH-#{version}-macOS.dmg"
   name "A2B: SSH"

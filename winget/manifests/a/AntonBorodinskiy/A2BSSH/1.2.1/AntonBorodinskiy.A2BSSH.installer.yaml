@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: AntonBorodinskiy.A2BSSH
+PackageVersion: 1.2.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/Anton-Borodinskiy/a2b-ssh/releases/download/v1.2.1/A2B-SSH-1.2.1-x64-Setup.exe
+    InstallerSha256: F43D25DC929C4E93C80CF06D35685AA2C1047255FE991DF42267C31C08D6E00B
+ManifestType: installer
+ManifestVersion: 1.6.0
