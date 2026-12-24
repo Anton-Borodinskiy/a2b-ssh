@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+PackageIdentifier: AntonBorodinskiy.A2BSSH
+PackageVersion: 1.2.2
+PackageLocale: en-US
+Publisher: Anton Borodinskiy
+PublisherUrl: https://github.com/Anton-Borodinskiy/a2b-ssh
+PublisherSupportUrl: https://github.com/Anton-Borodinskiy/a2b-ssh/issues
+PrivacyUrl: https://github.com/Anton-Borodinskiy/a2b-ssh/blob/main/PRIVACY.md
+PackageName: A2B: SSH
+PackageUrl: https://github.com/Anton-Borodinskiy/a2b-ssh
+License: Proprietary (Freeware)
+LicenseUrl: https://github.com/Anton-Borodinskiy/a2b-ssh/blob/main/LICENSE
+ShortDescription: Multi-pane SSH, SFTP, Telnet, Mosh, Serial COM & TFTP client with E2EE sync, Master Key & Local MCP.
+Tags:
+  - ssh
+  - sftp
+  - telnet
+  - terminal
+  - serial
+  - tftp
+  - devops
+  - netops
+  - cisco
+  - mcp
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

@@ -22,8 +22,8 @@
 | Platform | Store (Recommended) | Direct Download (GitHub Releases) |
 |---|---|---|
 | **iOS & iPadOS** | [Download on the App Store](https://apps.apple.com/app/id6845424426) | — |
-| **macOS 15+** *(Apple Silicon & Intel)* | Mac App Store *(in review)* | **[A2B-SSH-1.2.1-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.1-macOS.dmg)** *(Apple Developer ID Signed & Notarized)* |
-| **Windows** *(x64)* | Microsoft Store *(pending verification)* | **[Setup.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.1-x64-Setup.exe)** · **[Portable.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.1-x64-Portable.exe)** |
+| **macOS 15+** *(Apple Silicon & Intel)* | Mac App Store *(in review)* | **[A2B-SSH-1.2.2-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.2-macOS.dmg)** *(Apple Developer ID Signed & Notarized)* |
+| **Windows** *(x64)* | Microsoft Store *(pending verification)* | **[Setup.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.2-x64-Setup.exe)** · **[Portable.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.2-x64-Portable.exe)** |
 | **Checksums** | — | [SHA256SUMS.txt](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/SHA256SUMS.txt) |
 
 ### Install via Homebrew (macOS)
@@ -32,7 +32,7 @@ brew tap Anton-Borodinskiy/a2b-ssh https://github.com/Anton-Borodinskiy/a2b-ssh
 brew install --cask a2b-ssh
 ```
 
-*(Windows `winget` manifests are included in [`winget/`](winget/manifests/a/AntonBorodinskiy/A2BSSH/1.2.1/). Direct macOS & Windows builds automatically check GitHub Releases for new versions.)*
+*(Windows `winget` manifests are included in [`winget/`](winget/manifests/a/AntonBorodinskiy/A2BSSH/1.2.2/). Direct macOS & Windows builds automatically check GitHub Releases for new versions.)*
 
 > **macOS:** The `.dmg` is signed with Apple Developer ID and notarized by Apple — it opens cleanly on any Mac with Gatekeeper enabled.  
 > **Windows:** Direct `.exe` / `Portable.exe` builds are currently unsigned, so Windows SmartScreen may prompt *More info → Run anyway*. For zero-warning installation with automatic updates, use the **Microsoft Store** version once live.
