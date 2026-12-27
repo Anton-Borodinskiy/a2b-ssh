@@ -40,12 +40,22 @@ brew install --cask a2b-ssh
 
 ## Screenshots
 
-| macOS Split Panes | Windows Desktop |
-|---|---|
-| ![A2B: SSH macOS](assets/mac_split.png) | ![A2B: SSH Windows](assets/win_split.png) |
-
+### macOS
 <p align="center">
-  <img src="assets/ipad_dual.png" width="76%" alt="A2B: SSH iPadOS Dual Pane"/>
+  <img src="assets/mac_split.png" width="100%" alt="A2B: SSH macOS multi-pane workspace" />
+</p>
+
+### Windows
+<p align="center">
+  <img src="assets/win_split.png" width="100%" alt="A2B: SSH Windows desktop workspace" />
+</p>
+
+### iPadOS & iPhone Duo
+<p align="center">
+  <img src="assets/ipad_dual.png" width="100%" alt="A2B: SSH iPadOS horizontal dual-pane" />
+</p>
+<p align="center">
+  <img src="assets/duo_dual.png" width="100%" alt="A2B: SSH iPhone Duo unfolded dual-pane" />
 </p>
 
 ---
