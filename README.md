@@ -22,7 +22,7 @@
 | Platform | Store | Direct Download (GitHub Releases) |
 |---|---|---|
 | **iOS, iPhone Duo & iPadOS** | [App Store](https://apps.apple.com/app/id6845424426) | — |
-| **macOS 15+** *(Apple Silicon & Intel)* | [Mac App Store](https://apps.apple.com/app/id6845424426) | **[A2B-SSH-1.2.7-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.7-macOS.dmg)** *(Developer ID Signed & Notarized)* |
+| **macOS 15+** *(Apple Silicon & Intel)* | [Mac App Store](https://apps.apple.com/app/id6845424426) | **[A2B-SSH-1.2.8-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.8-macOS.dmg)** *(Developer ID Signed & Notarized)* |
 | **Windows** *(x64)* | Microsoft Store *(pending account verification)* | **[Setup.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.7-x64-Setup.exe)** · **[Portable.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.7-x64-Portable.exe)** |
 | **Checksums** | — | [SHA256SUMS.txt](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/SHA256SUMS.txt) |
 
