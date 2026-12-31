@@ -22,8 +22,8 @@
 | Platform | Store | Direct Download (GitHub Releases) |
 |---|---|---|
 | **iOS, iPhone Duo & iPadOS** | [App Store](https://apps.apple.com/app/id6845424426) | — |
-| **macOS 15+** *(Apple Silicon & Intel)* | [Mac App Store](https://apps.apple.com/app/id6845424426) | **[A2B-SSH-1.2.5-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.5-macOS.dmg)** *(Developer ID Signed & Notarized)* |
-| **Windows** *(x64)* | Microsoft Store *(pending account verification)* | **[Setup.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.5-x64-Setup.exe)** · **[Portable.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.5-x64-Portable.exe)** |
+| **macOS 15+** *(Apple Silicon & Intel)* | [Mac App Store](https://apps.apple.com/app/id6845424426) | **[A2B-SSH-1.2.6-macOS.dmg](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.6-macOS.dmg)** *(Developer ID Signed & Notarized)* |
+| **Windows** *(x64)* | Microsoft Store *(pending account verification)* | **[Setup.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.6-x64-Setup.exe)** · **[Portable.exe](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/A2B-SSH-1.2.6-x64-Portable.exe)** |
 | **Checksums** | — | [SHA256SUMS.txt](https://github.com/Anton-Borodinskiy/a2b-ssh/releases/latest/download/SHA256SUMS.txt) |
 
 ### Homebrew (macOS)
@@ -32,7 +32,7 @@ brew tap Anton-Borodinskiy/a2b-ssh https://github.com/Anton-Borodinskiy/a2b-ssh
 brew install --cask a2b-ssh
 ```
 
-*(Windows `winget` manifests are in [`winget/`](winget/manifests/a/AntonBorodinskiy/A2BSSH/1.2.5/). Direct macOS and Windows builds check GitHub Releases for updates.)*
+*(Windows `winget` manifests are in [`winget/`](winget/manifests/a/AntonBorodinskiy/A2BSSH/1.2.6/). Direct macOS and Windows builds check GitHub Releases for updates.)*
 
 > **Windows SmartScreen:** Direct `.exe` / `Portable.exe` builds are currently unsigned (*More info → Run anyway*). Signed builds will be distributed via Microsoft Store once publisher verification finishes.
 
